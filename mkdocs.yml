@@ -1,0 +1,8 @@
+site_name: Práctica 5 - Formularios PHP
+
+nav:
+  - Inicio: index.md
+  - Documentación_del_ejercicio: 5_FORMULARIS_JESUSALVAREZ.md
+
+theme:
+  name: mkdocs
